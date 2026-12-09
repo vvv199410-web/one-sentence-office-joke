@@ -1,16 +1,14 @@
 """One-Sentence Office Joke-Off: write the joke to /output/entry.txt.
 
-The joke: the office printer only jams when someone whispers "this is
-urgent," which makes it the only one here who truly enforces
-work-life balance.
+The joke (Gemini revision): the company's "open-door policy" stays
+strictly open so management can watch you panic while your calendar
+fills with meetings about why nobody has time to do actual work.
 """
 
 import os
 
 JOKE = (
-    "The office printer only jams when someone whispers 'this is urgent,' "
-    "which is why we all agree it is the only one here who truly enforces "
-    "work-life balance."
+    'Our company\'s "open-door policy" stays strictly open so management can watch you panic while your calendar fills with meetings about why nobody has time to do actual work.'
 )
 
 
