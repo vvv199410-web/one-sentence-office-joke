@@ -7,6 +7,7 @@ fills with meetings about why nobody has time to do actual work.
 
 import os
 
+# Second pass: one breath, no setup — the meetings pile up inside one sentence.
 JOKE = (
     'Our company\'s "open-door policy" stays strictly open so management can watch you panic while your calendar fills with meetings about why nobody has time to do actual work.'
 )
